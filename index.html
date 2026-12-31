@@ -14,10 +14,12 @@ body,h1,h2,h3,p,figure{margin:0}
 body{color:var(--ink);font:17px/1.55 Arial,Helvetica,sans-serif}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;color:inherit}
-.wrap{width:min(88%,1220px);margin:auto}
+.wrap{width:min(90%,1340px);margin:auto}
 header .wrap,nav,.brand,.btn,.row,.controls,.label,footer .wrap{display:flex;align-items:center}
 header .wrap,footer .wrap,.row{justify-content:space-between}
-header .wrap{height:90px}
+header{background:var(--ink);color:white}
+header .wrap{height:76px}
+header .mark{background:var(--orange)}
 .brand{gap:12px;font-size:23px;font-weight:900;line-height:1;letter-spacing:.02em}
 .brand small{display:block;font-size:11px;letter-spacing:.233em;margin-top:5px}
 .mark{width:49px;height:50px;background:currentColor;mask:url(images/monarch-logo.png) center/contain no-repeat}
@@ -25,59 +27,67 @@ nav{gap:clamp(22px,3vw,54px);font-size:15px;font-weight:600}
 nav a:hover,footer a:hover{text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:6px}
 .btn{display:inline-flex;justify-content:center;gap:12px;font-size:16px;font-weight:bold;background:var(--orange);color:#191919;padding:16px 24px;border-radius:5px;transition:background .18s}
 .btn:hover{background:#ff833a}
-header .btn{padding:13px 20px;background:var(--ink);color:white}
-header .btn:hover{background:#222}
-header svg{color:var(--orange)}
+header .btn{padding:11px 19px}
+
 svg{width:21px;height:21px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
 body>svg{position:absolute;width:0;height:0}
 .hero{position:relative;isolation:isolate;background:#252b24;color:white}
-.hero img,.hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 49%;z-index:-2}
+.hero img,.hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;z-index:-2}
 .hero:after{content:"";background:linear-gradient(90deg,rgba(13,20,13,.86),rgba(15,23,12,.61) 41%,transparent 80%),linear-gradient(0deg,#0006,transparent 35%);z-index:-1}
-.hero .wrap{position:relative;min-height:clamp(545px,44vw,695px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:76px 0 92px}
+.hero .wrap{position:relative;min-height:clamp(465px,39vw,635px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:48px 0 58px}
 .label{gap:10px;font-weight:bold;font-size:12px;line-height:1.4;letter-spacing:.15em;text-transform:uppercase}
 .label:before{content:'';width:36px;height:3px;background:var(--orange)}
 h1,h2{font-weight:750;line-height:1;letter-spacing:-.055em}
-h1{font-size:clamp(64px,6.5vw,102px);margin:23px 0}
+h1{font-size:clamp(64px,6.5vw,102px);margin:17px 0}
 h1 span{color:var(--orange)}
-.hero p{font-size:clamp(18px,1.45vw,22px);max-width:495px;text-wrap:balance;line-height:1.5;margin-bottom:31px}
+.hero p{font-size:clamp(18px,1.45vw,22px);max-width:495px;text-wrap:balance;line-height:1.5;margin-bottom:24px}
 .controls{position:absolute;bottom:34px;right:0;gap:10px}
 .controls button{display:grid;place-items:center;width:45px;height:45px;border-radius:50%;background:#2224;border:1px solid #fffc}
 .controls button:hover{background:var(--ink)}
 .controls span{font-size:14px;font-weight:bold;letter-spacing:.12em;margin-right:10px}
-section:not(.hero){padding:clamp(58px,6vw,100px) 0}
-h2{font-size:clamp(40px,4vw,62px);margin:15px 0 36px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.grid img{width:100%;aspect-ratio:1.52;object-fit:cover;display:block;border-radius:6px}
-h3{font-size:26px;line-height:1.2;margin:22px 0 10px;letter-spacing:-.035em}
-article p{color:#575757}
-.winter{display:flex;align-items:center;gap:25px;background:#eff2ec;padding:24px 30px;margin-top:40px;border-radius:6px}
+section:not(.hero){padding:clamp(28px,2.7vw,44px) 0}
+h2{font-size:clamp(32px,3vw,48px);margin:0 0 21px;display:flex;align-items:center;gap:16px}
+h2:before{content:"";background:var(--orange);width:6px;height:.83em;flex:none}
+h2:after{content:"";height:1px;background:currentColor;opacity:.22;flex:1;margin-left:8px}
+#services{background:#e7ecdf}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid img{width:100%;aspect-ratio:1.85;object-fit:cover;display:block;border-radius:6px}
+h3{font-size:clamp(20px,1.85vw,28px);line-height:1.15;margin:15px 0 6px;letter-spacing:-.035em}
+article p,.winter p{color:#363c32;font-size:16px;line-height:1.45}
+.winter{display:flex;align-items:center;gap:18px;background:var(--sage);color:#1d261b;padding:16px 22px;margin-top:23px;border-radius:6px}
 .winter svg{width:38px;height:38px;stroke-width:1.3}
-.winter h3{margin:0}
-#work{background:#f5f5f1}
+.winter h3{margin:0;flex:none}.winter p{color:inherit}
+#work{background:var(--ink);color:white}
+figure{position:relative;border-radius:5px;overflow:hidden}
 .photos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.photos img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:5px}
-figcaption{font-size:16px;font-weight:600;margin-top:12px}
+.photos img{width:100%;aspect-ratio:1.22;object-fit:cover;display:block;border-radius:5px}
+figcaption{position:absolute;inset:auto 0 0;padding:50px 16px 15px;font-size:17px;font-weight:600;line-height:1.2;background:linear-gradient(transparent,#000d)}
 #area{background:var(--sage);color:#222921}
-#area h2{margin:18px 0}
+#area h2{margin:0 0 10px;display:block}#area h2:before,#area h2:after{display:none}
 #area p{max-width:590px}
 #area .btn{background:var(--ink);color:white;font-size:21px}
 #area .btn:hover{background:#222}
-footer{background:var(--ink);color:white;font-size:14px;padding:38px 0}
+footer{background:var(--ink);color:white;font-size:14px;padding:24px 0}
 @media(max-width:900px){
 nav{display:none}
-.grid{gap:18px}
+.grid{grid-template-columns:1fr;gap:14px}
+article{display:grid;grid-template-columns:34% 1fr;column-gap:16px;align-content:center;grid-template-rows:1fr auto auto 1fr}
+.grid img{grid-row:1/5;height:100%;aspect-ratio:1.7}
+article h3{grid-row:2;margin:0 0 5px}
+article p{grid-row:3}
+.winter{gap:12px;padding:15px;margin-top:16px}
 .row{flex-direction:column;align-items:start;gap:26px}
 .hero img{object-position:64% center}
 .photos{grid-template-columns:1fr 1fr}
 }
 @media(max-width:700px){
-header .wrap{height:72px}
+header .wrap{height:64px}
 .brand{font-size:16px;gap:7px}
 .brand small{font-size:7.6px}
 .mark{width:34px;height:35px}
 header .btn{font-size:14px;padding:11px 12px;gap:6px}
 header svg{width:16px;height:16px}
-.hero .wrap{min-height:565px;padding:185px 0 86px;justify-content:flex-end}
+.hero .wrap{min-height:490px;padding:145px 0 75px;justify-content:flex-end}
 .hero img{object-position:82% center}
 .hero:after{background:linear-gradient(0deg,#0c150cef 2%,#101a10c9 44%,#0d130d22 90%)}
 h1{font-size:clamp(39px,11.8vw,68px);margin:16px 0}
@@ -86,11 +96,22 @@ h1{font-size:clamp(39px,11.8vw,68px);margin:16px 0}
 .label:before{width:24px}
 .controls{bottom:18px}
 .controls button{width:38px;height:38px}
-.grid{grid-template-columns:1fr;gap:34px}
-.winter{display:block;padding:22px}
-.winter h3{margin:6px 0}
-footer .wrap{align-items:start;flex-direction:column;gap:22px}
-figcaption{font-size:14px}
+h2{gap:10px;margin-bottom:16px}
+article{column-gap:13px;grid-template-columns:31% 1fr}
+.grid img{min-height:105px;aspect-ratio:auto}
+article p,.winter p{font-size:15px;line-height:1.38}
+.winter{display:grid;grid-template-columns:auto 1fr;gap:3px 12px}
+.winter svg{grid-row:1/3;width:30px}
+.photos{gap:10px}
+.photos img{aspect-ratio:.94}
+#area h2{font-size:clamp(26px,7.6vw,34px)}
+#area p{font-size:16px}
+.row{gap:16px}
+#area .btn{width:100%;padding:12px}
+footer .wrap{display:grid;grid-template-columns:auto auto;justify-content:space-between}
+footer .brand{grid-column:1/-1}
+footer .wrap{gap:12px}
+figcaption{font-size:14px;padding:35px 9px 10px}
 }
 @media(max-width:365px){header svg{display:none}header .btn{padding:10px 7px;font-size:13px}}
 </style>
@@ -117,17 +138,17 @@ figcaption{font-size:14px}
 <button aria-label="Previous photo"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button>
 <button aria-label="Next photo"><svg><use href="#arrow"/></svg></button></div>
 </div></section>
-<section id="services" class="wrap">
-<div class="label">Our services</div><h2>What we do</h2>
+<section id="services"><div class="wrap">
+<h2>Our services</h2>
 <div class="grid">
-<article><img src="images/weekly-mowing.jpg" alt="Fresh mowing stripes beside a driveway"><h3>Lawn care</h3><p>Weekly mowing, trimming and edging keep the grass even and the edges clean along fences, sidewalks and driveways.</p></article>
-<article><img src="images/retaining-wall-landscape.jpg" alt="Flowering plants in a tiered stone bed"><h3>Landscaping &amp; softscapes</h3><p>We shape planting beds, install shrubs and flowers, and refresh mulch around your home.</p></article>
-<article><img src="images/retaining-wall-install.jpg" alt="Block retaining wall under construction along a fence"><h3>Hardscapes &amp; construction</h3><p>We grade uneven ground, handle dirt work and build retaining walls to turn slopes into usable yard space.</p></article>
+<article><img src="images/weekly-mowing.jpg" alt="Fresh mowing stripes beside a driveway"><h3>Lawn care</h3><p>Weekly mowing, trimming and edging along fences, walks and driveways.</p></article>
+<article><img src="images/retaining-wall-landscape.jpg" alt="Flowering plants in a tiered stone bed"><h3>Landscaping &amp; softscapes</h3><p>Bed preparation, shrub and flower planting, and fresh mulch.</p></article>
+<article><img src="images/retaining-wall-install.jpg" alt="Block retaining wall under construction along a fence"><h3>Hardscapes &amp; construction</h3><p>Dirt work, grading and retaining walls that turn slopes into usable yard space.</p></article>
 </div>
-<div class="winter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22M2.5 6.5l19 11m-19 0 19-11M9 3l3 3 3-3M9 21l3-3 3 3M3 10l4-1-1-4m12 14-1-4 4-1M3 14l4 1-1 4M18 5l-1 4 4 1"/></svg><h3>Snow removal</h3><p>Need a driveway or walkway cleared this winter? Call to check availability in your neighborhood.</p></div>
+<div class="winter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22M2.5 6.5l19 11m-19 0 19-11M9 3l3 3 3-3M9 21l3-3 3 3M3 10l4-1-1-4m12 14-1-4 4-1M3 14l4 1-1 4M18 5l-1 4 4 1"/></svg><h3>Snow removal</h3><p>Driveway and walkway clearing. Call to check winter availability.</p></div></div>
 </section>
 <section id="work"><div class="wrap">
-<div class="label">Our work</div><h2>Out in the field</h2>
+<h2>Our work</h2>
 <div class="photos">
 <figure><img loading="lazy" src="images/mulch-edging.jpg" alt="Curved front walk lined with fresh black mulch"><figcaption>Mulch &amp; bed edging</figcaption></figure>
 <figure><img loading="lazy" src="images/lawn-hardscape.jpg" alt="Backyard lawn bordered by a patio and stone beds"><figcaption>Patio landscaping</figcaption></figure>
@@ -135,8 +156,8 @@ figcaption{font-size:14px}
 <figure><img loading="lazy" src="images/stump-removal.jpg" alt="Compact loader beside a large tree stump"><figcaption>Stump removal</figcaption></figure>
 </div></div></section>
 <section id="area"><div class="wrap row"><div>
-<div class="label">Service area</div><h2>Platte &amp; Clay counties</h2>
-<p>Have a project in the Kansas City Northland? Call with your property address and a description of the work so we can discuss timing and an estimate.</p></div>
+<h2>Platte &amp; Clay counties</h2>
+<p>Call with your address and project details for an estimate and scheduling in the Kansas City Northland.</p></div>
 <a class="btn" href="tel:+18163857205"><svg aria-hidden="true"><use href="#phone"/></svg>816-385-7205</a></div></section>
 </main>
 <footer><div class="wrap"><a class="brand" href="#top"><span class="mark"></span><span>MONARCH<small>PROPERTIES KC</small></span></a><a href="#services">Services</a><a href="#work">Our work</a><a href="#area">Service area</a><a href="#top">Back to top ↑</a></div></footer>
